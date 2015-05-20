@@ -55,9 +55,6 @@ $(function() {
         processing: true,
         serverSide: true,
         ajax: '{{ url("demo/data") }}',
-        search: {
-            caseInsensitive: true
-        },
         columns: [
             {data: 'id', name: 'id'},
             {data: 'name', name: 'name'},

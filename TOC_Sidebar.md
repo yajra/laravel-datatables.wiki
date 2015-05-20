@@ -7,14 +7,10 @@
 ---
 
 ##### Getting Started
-- [Basic of Datatables](Basics-of-Datatables)
-- [Basic IOC of Datatables](Basic-IOC-of-Datatables)
+- [Usage](Usage)
+- [Examples](Examples)
 
 ---
 
-##### Usage
-- [Basic](Basic)
-
----
-
-##### Examples
+##### Credits
+- [Credits](Credits)

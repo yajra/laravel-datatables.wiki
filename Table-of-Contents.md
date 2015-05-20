@@ -7,8 +7,8 @@
 ---
 
 ##### Getting Started
-- [Basics of Datatables](Basics-of-Datatables)
-- [Basics IOC of Datatables](Basics-IOC-of-Datatables)
+- [Basic of Datatables](Basics-of-Datatables)
+- [Basic IOC of Datatables](Basic-IOC-of-Datatables)
 
 ---
 

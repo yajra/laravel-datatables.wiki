@@ -8,6 +8,7 @@
 
 ##### Getting Started
 - [Usage](Usage)
+- [IOC Container](IOC-Container)
 - [Examples](Examples)
 
 ---

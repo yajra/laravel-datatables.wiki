@@ -11,6 +11,7 @@
 - [IOC Container](IOC-Container)
 - [Examples](Examples)
 - [API Documentation](http://yajra.github.io/laravel-datatables/api/)
+
 ---
 
 ##### Others

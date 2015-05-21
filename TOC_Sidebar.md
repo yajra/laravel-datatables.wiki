@@ -13,6 +13,27 @@
 
 ---
 
+##### Usage / API
+- [Add Column]
+- [Edit Column]
+- [Remove Column]
+- [Overriding Global Search]
+- [Array/Object Data Source]
+- [Row Id]
+- [Row Class]
+- [Row Data]
+- [Row Attribute]
+- [Filter Column]
+- [Extended Query Builder]
+- [Transformer]
+- [Query Builder Engine]
+- [Eloquent Engine]
+- [Collection Engine]
+- [IOC Container]
+- [Dependency Injection]
+
+---
+
 ##### Others
 - [Change Logs](https://github.com/yajra/laravel-datatables/blob/master/change-log.md)
 - [Credits](Credits)

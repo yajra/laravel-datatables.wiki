@@ -13,10 +13,6 @@
 
 ---
 
-##### Change Logs
+##### Others
 - [Change Logs](https://github.com/yajra/laravel-datatables/blob/master/change-log.md)
-
----
-
-##### Credits
 - [Credits](Credits)

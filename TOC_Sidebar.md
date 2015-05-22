@@ -8,7 +8,7 @@
 - [Quick Start](Quick-Start)
 - [Demo Application](Demo-Application)
 - [Usage](Usage)
-- [IOC Container](IOC-Container)
+- [IoC Container](IoC-Container)
 - [Examples](Examples)
 - [API Documentation](http://yajra.github.io/laravel-datatables/api/)
 
@@ -30,7 +30,7 @@
 - [Query Builder Engine](Query-Builder-Engine)
 - [Eloquent Engine](Eloquent-Engine)
 - [Collection Engine](Collection-Engine)
-- [IOC Container](IOC-Container)
+- [IoC Container](IoC-Container)
 - [Dependency Injection](Dependency-Injection)
 
 ##### Others

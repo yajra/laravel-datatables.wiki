@@ -1,5 +1,5 @@
-###IOC Container
-You can access `Datatables` class using Laravel's IOC container by accessing `datatables` key like `app('datatables')`. This will return an instance of `Datatables` class which will allow you to use the following Engines:
+###IoC Container
+You can access `Datatables` class using Laravel's IoC container by accessing `datatables` key like `app('datatables')`. This will return an instance of `Datatables` class which will allow you to use the following Engines:
 
 1. Query Builder Engine
 

@@ -18,7 +18,9 @@ class DemoController extends Controller
 
     public function getBasicData(Datatables $datatables)
     {
-        $users = User::select(['id', 'name', 'email', 'created_at', 'updated_at']);
+        $users = User::select([
+                 'id', 'name', 'email', 'created_at', 'updated_at'
+        ]);
 
         return $datatables->usingEloquent($users)->make(true);
     }

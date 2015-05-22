@@ -9,6 +9,7 @@
 - [Demo Application](Demo-Application)
 - [Usage](Usage)
 - [IoC Container](IoC-Container)
+- [Dependency Injection](Dependency-Injection)
 - [Examples](Examples)
 - [API Documentation](http://yajra.github.io/laravel-datatables/api/)
 
@@ -30,8 +31,6 @@
 - [Query Builder Engine](Query-Builder-Engine)
 - [Eloquent Engine](Eloquent-Engine)
 - [Collection Engine](Collection-Engine)
-- [IoC Container](IoC-Container)
-- [Dependency Injection](Dependency-Injection)
 
 ##### Others
 - [Change Logs](https://github.com/yajra/laravel-datatables/blob/master/change-log.md)

@@ -5,7 +5,7 @@
 ---
 
 ##### Getting Started
-- [Quick Start](Quick-Start)
+- [Quick Start](http://datatables.yajrabox.com/starter)
 - [Demo Application](Demo-Application)
 - [Usage](Usage)
 - [IoC Container](IoC-Container)

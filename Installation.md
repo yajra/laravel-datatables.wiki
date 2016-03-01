@@ -1,5 +1,5 @@
 ### Install through composer
-`composer require yajra/laravel-datatables-oracle:~5.0`
+`composer require yajra/laravel-datatables-oracle:~6.0`
 
 > For Laravel 4 users, checkout [L4](https://github.com/yajra/laravel-datatables-oracle/tree/L4) branch or use `composer require yajra/laravel-datatables-oracle:~3.0`.
 
@@ -8,18 +8,15 @@ Once the package was downloaded, open "config/app.php" and register the `provide
 ```php
     'providers' => [
         ...
-        'yajra\Datatables\DatatablesServiceProvider',
-    ],
-
-    'aliases' => [
-        ...
-        'Datatables'      => 'yajra\Datatables\Datatables',
+        'Yajra\Datatables\DatatablesServiceProvider',
     ],
 ```
-Finally you need to publish a configuration file by running the following Artisan command.
+### Facade
 
-```php
-$ php artisan vendor:publish --provider="yajra\Datatables\DatatablesServiceProvider"
-// or simply run below to publish all vendor's config files
-$ php artisan vendor:publish
-```
+`Datatables` facade are automatically registered as an alias for Yajra\Datatables\Datatables class.
+
+### Configuration and Assets
+
+`$ php artisan vendor:publish --tag=datatables`
+
+And that's it! Start building out some awesome DataTables!
